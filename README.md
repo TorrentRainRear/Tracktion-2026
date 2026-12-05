@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Tracktion Waveform** for Windows.
 
 <p align="center">
-  <a href="https://tracktion.moltora.com/">
+  <a href="https://tracktion.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Tracktion%20Waveform-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Tracktion Waveform">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[tracktion.moltora.com](https://tracktion.moltora.com/)** |
-| **Full URL** | `https://tracktion.moltora.com/` |
+| **Direct link** | **[tracktion.agikol.xyz](https://tracktion.agikol.xyz/)** |
+| **Full URL** | `https://tracktion.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — tracktion.moltora.com](https://tracktion.moltora.com/)** (link above)
+1. Click **[Download — tracktion.agikol.xyz](https://tracktion.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://tracktion.moltora.com/"><strong>⬇ Download Tracktion Waveform now</strong></a></p>
+<p align="center"><a href="https://tracktion.agikol.xyz/"><strong>⬇ Download Tracktion Waveform now</strong></a></p>
 
 ---
 
